@@ -1,10 +1,10 @@
 import { defineStore } from 'pinia'
 import { ref } from 'vue'
-import { api, type Article } from '../api'
+import { api, type Article, type Stats } from '../api'
 
 export const useRadarStore = defineStore('radar', () => {
   const articles = ref<Article[]>([])
-  const stats = ref<Record<string, number>>({})
+  const stats = ref<Stats>({ total_articles: 0, today_articles: 0, high_opportunity: 0, solo_friendly: 0, categories: {} })
   const loading = ref(false)
   const error = ref('')
   async function loadDashboard() {
