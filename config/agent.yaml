@@ -1,0 +1,8 @@
+max_search_queries: 10
+max_candidates: 50
+max_articles_per_run: 20
+max_llm_calls: 35
+stage_a_threshold: 6
+max_article_chars: 30000
+http_concurrency: 4
+

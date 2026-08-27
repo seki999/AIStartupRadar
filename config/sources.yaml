@@ -1,0 +1,12 @@
+feeds:
+  - name: TechCrunch Startups
+    url: https://techcrunch.com/category/startups/feed/
+  - name: Indie Hackers
+    url: https://www.indiehackers.com/feed.xml
+  - name: Hacker News RSS
+    url: https://news.ycombinator.com/rss
+hackernews:
+  enabled: true
+  story_types: [top, new, ask, show]
+  items_per_type: 20
+
