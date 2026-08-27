@@ -1,4 +1,4 @@
-import { createRouter, createWebHistory } from 'vue-router'
+import { createRouter, createWebHashHistory } from 'vue-router'
 import DashboardView from './views/DashboardView.vue'
 import ArticlesView from './views/ArticlesView.vue'
 import ArticleDetailView from './views/ArticleDetailView.vue'
@@ -9,7 +9,8 @@ import ResearchRunDetailView from './views/ResearchRunDetailView.vue'
 import SettingsView from './views/SettingsView.vue'
 
 export default createRouter({
-  history: createWebHistory(),
+  history: createWebHashHistory(),
+
   routes: [
     { path: '/', component: DashboardView },
     { path: '/articles', component: ArticlesView },
